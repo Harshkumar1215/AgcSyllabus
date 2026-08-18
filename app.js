@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // State Management
   let state = {
-    currentCourseId: 'mca-2025',
+    currentCourseId: SYLLABUS_DATA.courses[0].id,
     currentSem: 1,
     theme: localStorage.getItem('agc_theme') || 'dark',
     searchQuery: ''
