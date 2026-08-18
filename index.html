@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>AGC Syllabus Hub - Amritsar Group of Colleges (IKGPTU)</title>
+  <meta name="description" content="Official Syllabus, Scheme, Unit Breakdowns & Practice Quizzes for MCA (Batch 2021 Onwards) & BCA at Amritsar Group of Colleges / IKGPTU.">
+  <meta name="theme-color" content="#0f172a">
+  
+  <!-- Web Manifest -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="https://img.icons8.com/isometric/96/graduation-cap.png">
+
+  <!-- Google Fonts & Remix Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="app-container">
+
+    <!-- Top Sticky Header -->
+    <header class="app-header">
+      <div class="brand-badge">
+        <div class="brand-logo">AGC</div>
+        <div class="brand-title-wrap">
+          <span class="brand-name">AGC Syllabus Hub</span>
+          <span class="brand-sub">IKGPTU Autonomous • Amritsar</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+          <i class="ri-moon-fill"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Course Switcher Bar -->
+    <div class="course-bar">
+      <div class="course-select-wrap">
+        <select id="course-select" class="course-select">
+          <!-- Populated by JavaScript -->
+        </select>
+        <i class="ri-arrow-down-s-line course-select-arrow"></i>
+      </div>
+    </div>
+
+    <!-- Scrollable Semester Tabs -->
+    <div class="sem-tabs-wrap" id="sem-tabs">
+      <!-- Populated by JavaScript -->
+    </div>
+
+    <!-- Main Viewport Containers -->
+    <main class="main-viewport">
+
+      <!-- View 1: 📚 Syllabus Explorer View -->
+      <section id="syllabus-view" class="view-section active">
+        
+        <!-- Semester Summary Header Card -->
+        <div class="sem-overview-card" id="sem-overview">
+          <div class="sem-info">
+            <h2 id="sem-title">Semester 1</h2>
+            <p id="sem-sub">Total Credits: 24 • Max Marks: 750</p>
+          </div>
+          <div class="sem-stats">
+            <div class="stat-pill">
+              <div class="stat-val" id="stat-subj-count">10</div>
+              <div class="stat-lbl">Subjects</div>
+            </div>
+            <div class="stat-pill">
+              <div class="stat-val" id="stat-progress-pct">0%</div>
+              <div class="stat-lbl">Completed</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subjects Grid List -->
+        <div class="subjects-grid" id="subjects-container">
+          <!-- Populated by JavaScript -->
+        </div>
+
+      </section>
+
+      <!-- View 2: 🔍 Global Search View -->
+      <section id="search-view" class="view-section">
+        <div class="search-input-wrap">
+          <i class="ri-search-line search-icon"></i>
+          <input type="text" id="global-search-input" class="search-input" placeholder="Search subjects, units, or topics (e.g. Python, SQL, Binary Trees)...">
+        </div>
+        <div class="subjects-grid" id="search-results-container">
+          <div style="text-align: center; color: var(--text-muted); padding: 40px 10px;">
+            <i class="ri-search-2-line" style="font-size: 2.5rem; display: block; margin-bottom: 10px;"></i>
+            Type keywords above to search across all courses and semesters.
+          </div>
+        </div>
+      </section>
+
+      <!-- View 3: 🎯 Completion Tracker View -->
+      <section id="progress-view" class="view-section">
+        <div class="sem-overview-card" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(6, 182, 212, 0.15)); border-color: rgba(16, 185, 129, 0.4);">
+          <div>
+            <h2 style="color: var(--success);">Course Progress Tracker</h2>
+            <p id="overall-progress-sub">Track completed topics and study milestones</p>
+          </div>
+          <div class="stat-pill" style="border-color: var(--success);">
+            <div class="stat-val" id="overall-progress-pct" style="color: var(--success);">0%</div>
+            <div class="stat-lbl">Overall</div>
+          </div>
+        </div>
+
+        <div id="progress-breakdown-container" class="subjects-grid">
+          <!-- Populated by JavaScript -->
+        </div>
+      </section>
+
+      <!-- View 4: 📝 Practice Quiz View -->
+      <section id="quiz-view" class="view-section">
+        <div class="course-bar" style="padding: 0; background: none; border: none; margin-bottom: 16px;">
+          <div class="course-select-wrap">
+            <select id="quiz-subject-select" class="course-select">
+              <!-- Populated by JavaScript -->
+            </select>
+            <i class="ri-arrow-down-s-line course-select-arrow"></i>
+          </div>
+        </div>
+
+        <div id="quiz-card-container">
+          <!-- Populated by JavaScript -->
+        </div>
+      </section>
+
+      <!-- View 5: 🔖 Bookmarks View -->
+      <section id="bookmarks-view" class="view-section">
+        <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 14px;">Bookmarked Subjects</h3>
+        <div class="subjects-grid" id="bookmarks-container">
+          <!-- Populated by JavaScript -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Modal Drawer for Subject Syllabus Details -->
+    <div class="modal-overlay" id="syllabus-modal">
+      <div class="modal-drawer">
+        <div class="drawer-header">
+          <div class="drawer-title-wrap">
+            <h3 id="modal-subj-name">Computer Programming using C</h3>
+            <p id="modal-subj-code">PGCA-B1 • Bridge Course</p>
+          </div>
+          <button class="icon-btn" id="modal-close-btn">
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+
+        <div class="drawer-body" id="modal-drawer-body">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-target="syllabus-view">
+        <i class="ri-book-3-line"></i>
+        <span>Syllabus</span>
+      </button>
+      <button class="nav-item" data-target="search-view">
+        <i class="ri-search-line"></i>
+        <span>Search</span>
+      </button>
+      <button class="nav-item" data-target="progress-view">
+        <i class="ri-pulse-line"></i>
+        <span>Progress</span>
+      </button>
+      <button class="nav-item" data-target="quiz-view">
+        <i class="ri-questionnaire-line"></i>
+        <span>Quizzes</span>
+      </button>
+      <button class="nav-item" data-target="bookmarks-view">
+        <i class="ri-bookmark-3-line"></i>
+        <span>Saved</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script src="syllabusData.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

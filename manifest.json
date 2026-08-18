@@ -1,0 +1,21 @@
+{
+  "name": "AGC Syllabus Hub - Amritsar Group of Colleges",
+  "short_name": "AGC Syllabus",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/isometric/96/graduation-cap.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/isometric/512/graduation-cap.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
