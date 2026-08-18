@@ -1,7 +1,7 @@
 /**
  * AGC Syllabus Hub Data Source
  * Amritsar Group of Colleges (AGC) & IKGPTU
- * Master of Computer Applications (MCA Batch 2025 & 2021) & Bachelor of Computer Applications (BCA Batch 2025 & 2021)
+ * Bachelor of Computer Applications (BCA Batch 2024 & 2021) & Master of Computer Applications (MCA Batch 2025 & 2021)
  */
 
 const SYLLABUS_DATA = {
@@ -9,12 +9,12 @@ const SYLLABUS_DATA = {
   college: "Amritsar Group of Colleges (AGC Syllabus Hub)",
   courses: [
 {
-      "id": "bca-2025",
+      "id": "bca-2024",
       "name": "BCA (Bachelor of Computer Applications)",
-      "shortName": "BCA 2025",
-      "batch": "Batch 2025 Onwards (AGC Department Scheme)",
+      "shortName": "BCA 2024",
+      "batch": "Batch 2024 Onwards (AGC Department Scheme)",
       "duration": "3 Years (6 Semesters)",
-      "eligibility": "10+2 in any stream with minimum 40% marks.",
+      "eligibility": "10+2 in any stream from recognized Board/University.",
       "semesters": [
             {
                   "sem": 1,
@@ -32,49 +32,42 @@ const SYLLABUS_DATA = {
                               "internalMarks": 40,
                               "externalMarks": 60,
                               "totalMarks": 100,
-                              "outcomes": [
-                                    "Understand types of Sets & applications in daily life.",
-                                    "Understand relations & functions.",
-                                    "Understand Propositional Logic & Calculus.",
-                                    "Represent real life data using Matrices.",
-                                    "Calculate Probability & evaluate risks."
-                              ],
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Sets, Relations & Functions",
+                                          "title": "Sets & Relations",
                                           "topics": [
-                                                "Sets: Objectives, Representation, Null Set, Singleton, Finite/Infinite, Equal, Disjoint, Power Set, Universal Set, Venn Diagrams, Applications",
-                                                "Relations & Functions: Ordered Pairs, Cartesian Product, Equivalence Relations, Function Types & Compositions"
+                                                "Set: Representation, Types (Null, Singleton, Finite, Infinite, Equal, Equivalent, Disjoint, Subset, Power Set, Universal Set, Complement)",
+                                                "Operations on Sets, Venn diagrams, Applications of Sets",
+                                                "Relations & Functions: Ordered Pairs, Cartesian Product, Equivalence Relations, Function Compositions"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Logic & Propositional Calculus",
+                                          "title": "Logic Statement",
                                           "topics": [
-                                                "Logic Statements, Connectives, Conjunction, Disjunction, Negation, Logical Equivalence, Tautologies & Contradictions"
+                                                "Connectives, Logic Operations (Conjunction, Disjunction, Negation), Logical Equivalence, Tautologies & Contradictions"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Matrices & Progressions",
                                           "topics": [
-                                                "Matrices: Types, Matrix Operations, Transpose, Inverse, System of Linear Equations",
-                                                "Progressions: Arithmetic Progression (AP), Geometric Progression (GP), Means"
+                                                "Matrices: Types, Addition, Subtraction, Multiplication, Transpose, Inverse, System of Linear Equations",
+                                                "Progressions: Arithmetic Progression (AP), AP Sum & Means; Geometric Progression (GP), GP Sum & Means"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
                                           "title": "Probability",
                                           "topics": [
-                                                "Random Experiment, Sample Space, Events, Equally Likely, Independent Events, Conditional Probability"
+                                                "Random Experiment, Sample Space, Elementary & Compound Events, Mutually Exclusive Events, Conditional Probability"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Discrete Mathematics and its Applications, Kenneth H. Rosen.",
-                                    "Elementary Mathematics, Dr. RD Sharma.",
-                                    "Comprehensive Mathematics, Parmanand Gupta."
+                                    "Discrete Mathematics and its Applications, Kenneth H. Rosen, 6th Ed.",
+                                    "Elementary Mathematics, Dr. RD Sharma."
                               ]
                         },
                         {
@@ -87,129 +80,94 @@ const SYLLABUS_DATA = {
                               "internalMarks": 40,
                               "externalMarks": 60,
                               "totalMarks": 100,
-                              "outcomes": [
-                                    "Identify input & output devices.",
-                                    "Utilize functioning of computer system components.",
-                                    "Explain languages, OS & Word Processing.",
-                                    "Prepare documents using Spreadsheet & Presentation software.",
-                                    "Illustrate e-payment systems & emerging IT trends."
-                              ],
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Human Computer Interface & Hardware",
+                                          "title": "Human Computer Interface & Data Representation",
                                           "topics": [
-                                                "Hardware/Software concepts, CPU, Registers, System Bus, Memory Unit, Cache, SMPS, Motherboard, Ports",
-                                                "Input/Output Devices: Keyboard, Mouse, Scanner, OCR, OMR, Barcode Reader, Web Cam, Monitor, Printer, Plotter",
-                                                "Memory: RAM, ROM, Hard Disks, Optical Disks",
-                                                "Data Representation: Binary, Decimal, Hex, Octal, Conversions & Binary Arithmetic"
+                                                "Hardware & Software Concepts, Functional Units of CPU, System Bus, Memory, Inside Computer, SMPS, Motherboard, Ports",
+                                                "I/O Devices: Keyboard, Mouse, Scanner, OCR, OMR, Barcode Reader, Monitor, Printer, Plotter",
+                                                "Memory: Primary, Secondary, Cache, Hard Disk, Binary/Octal/Hex Conversions & Arithmetic"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Computing Concepts & Word Processing",
+                                          "title": "Computing & Word Processing",
                                           "topics": [
-                                                "Languages: Machine, Assembly, High-Level; OS as User Interface, Utilities",
-                                                "Word Processing: Editing, Formatting, Tables, Page Setup, Macros, Mail Merge, Equation Editor"
+                                                "Languages: Machine, Assembly, High-Level; OS as User Interface",
+                                                "MS-Word: Editing, Formatting, Tables, Page Settings, Spell Check, Macros, Mail Merge, Equation Editor"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Spreadsheet & Presentation Graphics",
                                           "topics": [
-                                                "Spreadsheet: Worksheets, Data Types, Formulas, Cell Referencing, Sorting, Filtering, Charts & Graphs",
-                                                "Presentation Software: Templates, Views, Slide Formatting, Animation, Slide Shows"
+                                                "Spreadsheet: Worksheets, Cell Formats, Formulas, Cell References, Sorting, Filtering, Charts & Graphs",
+                                                "PowerPoint: Templates, Views, Slide Formatting, Animation, Slide Shows"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
-                                          "title": "E-Payment Systems & Emerging Technologies",
+                                          "title": "E-Payment & Emerging Tech",
                                           "topics": [
-                                                "Electronic Payment: Secure SET, Digital Cash, E-Cheque, Smart Cards, Bitcoins, Crypto, EFT, UPI, IMPS, Digital Signatures",
-                                                "Emerging Tech: Intro to Bluetooth, Cloud Computing, Big Data, Data Mining, Mobile Computing, IoT"
+                                                "E-Payment: Digital Cash, Smart Cards, UPI, IMPS, Crypto, Digital Signatures",
+                                                "Emerging Tech: Bluetooth, Cloud Computing, Big Data, Data Mining, Mobile Computing, IoT"
                                           ]
                                     }
                               ],
                               "textbooks": [
                                     "Introduction to Computers, Peter Norton.",
-                                    "Computers Today, D. H. Sanders, McGraw Hill.",
-                                    "Computers, Larry Long & Nancy Long."
+                                    "Computers Today, D. H. Sanders, McGraw Hill."
                               ]
                         },
                         {
-                              "code": "BCA25101",
+                              "code": "BCA24103",
                               "name": "Programming in C",
                               "type": "Core Theory",
                               "category": "Theory",
-                              "credits": 4,
-                              "hours": 44,
+                              "credits": 3,
+                              "hours": 33,
                               "internalMarks": 40,
                               "externalMarks": 60,
                               "totalMarks": 100,
-                              "outcomes": [
-                                    "Design algorithms & choose right data types.",
-                                    "Implement C programs, operators & I/O functions.",
-                                    "Apply control statements for logical output.",
-                                    "Understand arrays, functions, structures & file handling."
-                              ],
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Logic Development & Fundamentals",
+                                          "title": "Logic Development & Operators",
                                           "topics": [
-                                                "Flowcharts, Problem Analysis, Pseudocode & Algorithms, Character Set, Identifiers, Keywords, Data Types",
-                                                "Operators: Arithmetic, Unary, Relational, Logical, Assignment & Conditional, Library Functions",
-                                                "Formatted & Unformatted Console I/O"
+                                                "Flowcharts, Algorithms, Pseudocode, Character Set, Keywords, Data Types, Constants, Variables",
+                                                "Operators: Arithmetic, Unary, Relational, Logical, Assignment, Conditional",
+                                                "Console I/O: Formatted & Unformatted Input Output"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Control Flow, Strings & Storage Classes",
+                                          "title": "Control Statements & Storage Classes",
                                           "topics": [
-                                                "Control Statements: while, do-while, for, nested loops, if-else, switch, break, continue",
-                                                "Strings: Declaration, String Handling Functions & Manipulation",
-                                                "Storage Classes: Automatic, External, Static Variables"
+                                                "Loops: while, do-while, for, nested loops, if-else, switch, break, continue",
+                                                "Strings & Storage Classes: Automatic, External, Static Variables"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Functions & Arrays",
                                           "topics": [
-                                                "Functions: Definition, Arguments, Call by Value vs Reference, Prototypes, Recursion",
-                                                "Arrays: 1D & Multi-dimensional Arrays, Array Processing"
+                                                "Functions: Definition, Arguments, Call by Value/Reference, Recursion",
+                                                "Arrays: 1D & Multi-Dimensional Processing"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
                                           "title": "Structures, Pointers & File Handling",
                                           "topics": [
-                                                "Structures & Unions: User defined types, Structure Pointers, Command Line Arguments",
-                                                "Pointers: Declaration, Address-of, Dereferencing, Pointers & Arrays",
-                                                "File Handling: File operations, modes, file pointers, fseek, ftell, rewind"
+                                                "Structures & Unions: User Defined Types, Pointers to Structures",
+                                                "Pointers & File Handling: Address-of, Pointer Variables, File Operations, Modes, Pointers"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Let us C, Yashvant Kanetkar, BPB Publications.",
-                                    "Programming in C, Byron Gottfried, McGraw Hill.",
-                                    "Object Oriented Programming, Lafore R."
-                              ]
-                        },
-                        {
-                              "code": "BCA25102",
-                              "name": "Introduction to IT Laboratory",
-                              "type": "Core Practical",
-                              "category": "Lab",
-                              "credits": 1,
-                              "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
-                              "totalMarks": 100,
-                              "labExperiments": [
-                                    "Word Processing: Font Formatting, Drop Cap, Headers/Footers, Resumes & Newsletters, Mail Merge",
-                                    "Spreadsheet: Scheduler Creation, Formulas (AVERAGE, VLOOKUP), Split Cells, Pivot Tables",
-                                    "PowerPoint: Interactive Presentations, Slide Master, Custom Animation & Transitions",
-                                    "Internet Applications: Browser Setup, E-mail Account Setup, Online Banking & Bill Payment"
+                                    "Let us C, Yashvant P Kanetkar, BPB.",
+                                    "Programming in ANSI C, E. Balagurusamy, TMH."
                               ]
                         },
                         {
@@ -224,11 +182,12 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "labExperiments": [
                                     "Design and print Title Page of Magazine/Book",
-                                    "Prepare designs for Flex & NSS Certificates",
-                                    "Design Business Cards, Envelopes & Invoices",
-                                    "Create Newsletters, Invitation Cards & Advert Brochures",
-                                    "Design College/Govt Logos with Watermarks & Playcards",
-                                    "Design & Print Question Paper & Flex Collage"
+                                    "Prepare multiple flex designs using DTP tools",
+                                    "Prepare NSS Appreciation Certificates with University/College logos",
+                                    "Design 5 Business Cards & Envelopes with company logos",
+                                    "Design Invoices, Newsletters, Invitation Cards, Brochures",
+                                    "Design college logos as watermark and motivation playcards",
+                                    "Design flex collages, question papers & 20-page assignment book"
                               ]
                         },
                         {
@@ -242,16 +201,34 @@ const SYLLABUS_DATA = {
                               "externalMarks": 40,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Basic Programs: Print message, Add numbers, Square & Average",
-                                    "Operators & Expressions: Net Salary Calculation, Area of Circle & Cube Volume",
-                                    "Control Flow: Nested If, Switch Calculator, Prime Number Check, Factorial",
-                                    "Arrays & Strings: Matrix Addition, String Length, Copy, Compare, Reverse",
-                                    "Pointers, Structures & Files: Pointer Arithmetic, Student I-Card Structure, File Read/Write Operations"
+                                    "Name Display, Addition, Square, Average of 3 numbers, ASCII value",
+                                    "Quotient/Remainder, Simple Interest, Net Salary Calculation, Circle Area",
+                                    "Cube Volume, Unformatted I/O, Rectangle Area, Nested If Largest Number",
+                                    "Multiplication Table (for/while), Switch Calculator, Prime Number Check",
+                                    "Functions, Factorial, Matrix Sum, String Length/Copy/Compare/Reverse",
+                                    "Pointers, Structure vs Union memory, Student I-Card Structure, File Read/Write"
                               ]
                         },
                         {
-                              "code": "AEC25101",
-                              "name": "Effective Communication",
+                              "code": "BCA24106",
+                              "name": "Introduction to Computer & IT Laboratory",
+                              "type": "Core Practical",
+                              "category": "Lab",
+                              "credits": 2,
+                              "hours": 4,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "MS-Word: Drop Cap, Text Effects, Headers/Footers, Mail Merge, Resumes, Newsletters",
+                                    "MS-Excel: Schedulers, Formulas (VLOOKUP, AVERAGE), Cell Referencing, Pivot Tables",
+                                    "MS-PowerPoint: Slide Master, Audio/Video Embedding, Animations, Slide Transitions",
+                                    "Internet: Web Browser Setup, Email Account, Online Banking & Bill Payments"
+                              ]
+                        },
+                        {
+                              "code": "AEC24101",
+                              "name": "Foundation Course in English-I",
                               "type": "AECC",
                               "category": "Theory",
                               "credits": 2,
@@ -262,43 +239,43 @@ const SYLLABUS_DATA = {
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Communication & Non-Verbal Cues",
+                                          "title": "Communication Overview",
                                           "topics": [
-                                                "Communication Meaning, Process, Kinds, Barriers & Overcoming Barriers",
-                                                "Non-Verbal Communication Components & Cues"
+                                                "Meaning, Process, Kinds, Barriers of Communication",
+                                                "Verbal & Non-Verbal Communication: Kinesics, Paralanguage, Proxemics"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Grammar Fundamentals",
+                                          "title": "Vocabulary Building",
                                           "topics": [
-                                                "Parts of Speech, Tenses, Active & Passive Voice"
+                                                "Everyday & Academic Vocabulary Expansion"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
-                                          "title": "Effective Listening Skills",
+                                          "title": "Word Formation",
                                           "topics": [
-                                                "Listening vs Hearing, Effective Listening Techniques, Types & Barriers"
+                                                "Prefix, Suffix and Collocation Usage in Context"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
-                                          "title": "Reading & Presentation Skills",
+                                          "title": "Reading & Writing",
                                           "topics": [
-                                                "Reading Techniques & Comprehension, Presentation Skills & Audio-Visual Aids"
+                                                "Gears of Reading, Effective Reading Skills, Unseen Comprehension Passages"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Technical Communication, Meenakshi Raman & Sangeeta Sharma, Oxford.",
-                                    "Communication Skills, Sanjay Kumar & Pushp Lata."
+                                    "Technical Communication, Meenakshi Raman, Sangeeta Sharma.",
+                                    "Essentials of English Grammar & Composition, N.K Aggarwal."
                               ]
                         },
                         {
                               "code": "VAC24101",
                               "name": "Universal Human Values",
-                              "type": "Value Added",
+                              "type": "Value Added Course",
                               "category": "Theory",
                               "credits": 3,
                               "hours": 33,
@@ -308,30 +285,30 @@ const SYLLABUS_DATA = {
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Introduction to Value Education",
+                                          "title": "Value Education & Self Exploration",
                                           "topics": [
-                                                "Need, Process & Self-Exploration of Value Education"
+                                                "Process of Value Education, Self Exploration, Basic Human Aspirations"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Basic Human Aspirations",
+                                          "title": "Self & Body Co-existence",
                                           "topics": [
-                                                "Basic Human Aspirations & Fulfillment Program"
+                                                "Understanding Human Being as Co-existence of Self (I) and Body"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Harmony in Self & Body",
                                           "topics": [
-                                                "Understanding Human Being as Co-existence of Self (I) and Body, Harmony in Self & Body"
+                                                "Understanding Harmony in Self and Body, Sanyama & Svasthya"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
-                                          "title": "Harmony in Family, Society & Nature",
+                                          "title": "Family, Society & Nature Harmony",
                                           "topics": [
-                                                "Harmony in Family, Extending to Society, Harmony in Nature & Existence"
+                                                "Harmony in Family & Society, Holistic Perception of Harmony in Existence"
                                           ]
                                     }
                               ],
@@ -344,13 +321,13 @@ const SYLLABUS_DATA = {
             {
                   "sem": 2,
                   "title": "Semester 2",
-                  "totalCredits": 20,
+                  "totalCredits": 21,
                   "totalMarks": 900,
                   "subjects": [
                         {
                               "code": "BCA24201",
                               "name": "Fundamental of Statistics",
-                              "type": "Core Theory",
+                              "type": "Multidisciplinary",
                               "category": "Theory",
                               "credits": 3,
                               "hours": 33,
@@ -359,30 +336,30 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Statistics Intro & Data Collection",
+                                          "unitNumber": "Unit I",
+                                          "title": "Statistics & Collection of Data",
                                           "topics": [
-                                                "Origin, Scope, Functions, Limitations & Distrust of Statistics",
-                                                "Primary & Secondary Data Collection Methods, Rounding off & Statistical Errors"
+                                                "Origin, Scope, Functions, Uses, Limitations & Distrust of Statistics",
+                                                "Primary & Secondary Data Collection Methods, Statistical Errors, Rounding Off"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Classification & Graphical Presentation",
+                                          "unitNumber": "Unit II",
+                                          "title": "Classification & Data Presentation",
                                           "topics": [
-                                                "Frequency Distribution, Tabular Presentation Rules & Construction",
+                                                "Frequency Distribution, Tabular Presentation Rules & Types",
                                                 "Diagrammatic & Graphical Presentation: Histograms, Polygons, Ogive Curves"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Measures of Central Tendency",
                                           "topics": [
-                                                "Arithmetic Mean, Median, Mode, Harmonic Mean: Properties, Merits & Demerits"
+                                                "Arithmetic Mean, Median, Mode, Harmonic Mean: Calculation, Merits & Demerits"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
+                                          "unitNumber": "Unit IV",
                                           "title": "Measures of Dispersion",
                                           "topics": [
                                                 "Range, Standard Deviation, Mean Deviation, Coefficient of Variation"
@@ -390,7 +367,7 @@ const SYLLABUS_DATA = {
                                     }
                               ],
                               "textbooks": [
-                                    "Statistics and Data Analysis, Abebe, Daniels, McKean.",
+                                    "Statistics and Data Analysis, A. Abebe, J. Daniels, J.W. McKean.",
                                     "Introductory Statistics, Weiss, N.A."
                               ]
                         },
@@ -409,42 +386,40 @@ const SYLLABUS_DATA = {
                                           "unitNumber": "Part I",
                                           "title": "Logic Gates & Boolean Algebra",
                                           "topics": [
-                                                "Logic Gates: AND, OR, NOT, NAND, NOR, XOR, XNOR",
-                                                "Boolean Algebra: Simplification, SOP/POS Forms, K-Map Simplification"
+                                                "Basic & Universal Gates, Boolean Algebra Simplification, SOP/POS, K-Maps"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
                                           "title": "Combinational Logic Circuits",
                                           "topics": [
-                                                "Half/Full Adders & Subtractors, Parallel Binary Adder, Multiplexers, Demultiplexers, Encoders, Decoders"
+                                                "Half/Full Adders & Subtractors, Parallel Binary Adder, MUX/DEMUX, Encoders & Decoders"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Sequential Logic Circuits",
                                           "topics": [
-                                                "Latches, Flip-Flops: RS, JK, Master-Slave JK, D, T Flip-Flops, Race Around Condition"
+                                                "Latches, RS, JK, Master-Slave JK, D, T Flip-Flops, Race Around Condition"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
                                           "title": "Computer Organization & Bus System",
                                           "topics": [
-                                                "Von Neumann, Harvard, RISC/CISC Architectures, Instruction Formats",
-                                                "Common Bus System: 16-Bit Common Bus & Register Micro-operations"
+                                                "Von Neumann & Harvard Architectures, RISC/CISC, Instruction Formats, 16-Bit Common Bus System"
                                           ]
                                     }
                               ],
                               "textbooks": [
                                     "Computer Organization and Architecture, Stallings, 8th Ed.",
-                                    "Digital Fundamentals, Floyd."
+                                    "Digital Fundamentals, Floyd, 9th Ed."
                               ]
                         },
                         {
                               "code": "BCA24203",
                               "name": "Object Oriented Programming using C++",
-                              "type": "Skill Enhancement",
+                              "type": "Core Theory",
                               "category": "Theory",
                               "credits": 3,
                               "hours": 33,
@@ -454,45 +429,44 @@ const SYLLABUS_DATA = {
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "OOP Principles & C++ Overview",
+                                          "title": "OOP Principles",
                                           "topics": [
-                                                "Basic features of OOP, Structure of C++ Program, Procedure vs OOP comparison"
+                                                "OOP Features, Procedure vs OOP, C++ Program Structure & Compilation"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
                                           "title": "Classes, Objects & Constructors",
                                           "topics": [
-                                                "Class Definition, Member Functions, Access Specifiers, Array of Objects",
-                                                "Constructors: Default, Parameterized, Copy, Multiple Constructors, Destructors"
+                                                "Class Definition, Access Specifiers, Array of Objects",
+                                                "Constructors: Default, Parameterized, Copy, Destructors"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
                                           "title": "Inheritance & Operator Overloading",
                                           "topics": [
-                                                "Inheritance Types: Single, Multiple, Multilevel, Hierarchical, Hybrid",
-                                                "Operator Overloading: Unary & Binary Overloading Rules"
+                                                "Single, Multiple, Multilevel, Hierarchical, Hybrid Inheritance",
+                                                "Unary & Binary Operator Overloading Rules"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
                                           "title": "Polymorphism & File Handling",
                                           "topics": [
-                                                "Virtual Functions, Pure Virtual Functions, Abstract Classes",
-                                                "File Streams, Opening/Closing Files, File Pointers & I/O Operations"
+                                                "Early vs Late Binding, Virtual Functions, Abstract Classes, File I/O Streams"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Object Oriented Programming with C++, E. Balagurusamy, 4th Ed.",
+                                    "Object Oriented Programming with C++, E. Balagurusamy.",
                                     "Object Oriented Programming in Turbo C++, Robert Lafore."
                               ]
                         },
                         {
                               "code": "BCA24204",
                               "name": "Object Oriented Programming using C++ Laboratory",
-                              "type": "Skill Enhancement Lab",
+                              "type": "Core Practical",
                               "category": "Lab",
                               "credits": 2,
                               "hours": 4,
@@ -500,43 +474,42 @@ const SYLLABUS_DATA = {
                               "externalMarks": 40,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Reference Variables & Swapping, Largest of 3 Numbers, Factorial",
+                                    "Swapping Integers using Reference Variables, Largest of 3 Numbers",
                                     "Bank Account Class with Deposit/Withdrawal & Array of Objects",
                                     "Function Overloading for Triangle Area Calculation",
-                                    "Inheritance: Publication Class (Book/Tape) & Exam Results (Student/Exam/Result)",
-                                    "Operator Overloading: Unary ++ and Binary +",
-                                    "Virtual Functions, Abstract Classes, File I/O Operations"
+                                    "Inheritance: Publication Class (Book/Tape) & Student/Exam/Result",
+                                    "Unary ++ & Binary + Operator Overloading, Virtual Functions, Abstract Classes, File I/O"
                               ]
                         },
                         {
-                              "code": "BCA25201",
+                              "code": "BCA24205",
                               "name": "Fundamental of Statistics Laboratory",
-                              "type": "Core Practical",
+                              "type": "Multidisciplinary Lab",
                               "category": "Lab",
-                              "credits": 1,
-                              "hours": 2,
+                              "credits": 2,
+                              "hours": 4,
                               "internalMarks": 60,
                               "externalMarks": 40,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Data Sorting, Addition/Subtraction/Multiplication in Excel",
-                                    "Tabular & Graphical Presentation of College Student Strength",
-                                    "Central Tendency & Frequency Distributions (Histogram, Ogive)",
+                                    "Data Sorting & Max/Min Market Data in Excel",
+                                    "Student Strength Tabular & Graphical Representation",
+                                    "Frequency Distributions (Histogram, Polygon, Ogive Curves)",
                                     "Median, Mode & Dispersion (Range, Standard Deviation) in Spreadsheet"
                               ]
                         },
                         {
-                              "code": "BCA25202",
+                              "code": "BCA24206",
                               "name": "Computer System Architecture Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
-                              "credits": 1,
-                              "hours": 2,
+                              "credits": 2,
+                              "hours": 4,
                               "internalMarks": 60,
                               "externalMarks": 40,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Truth Table Verification of Logic Gates & Universal Gates",
+                                    "Logic Gates & Universal Gates Truth Table Verification",
                                     "Half/Full Adder & Subtractor Circuits",
                                     "Decoders, Encoders, MUX & DEMUX Circuits",
                                     "Flip-Flops (SR, JK, Master-Slave, D, T)",
@@ -544,55 +517,9 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25203",
-                              "name": "Feature Engineering",
-                              "type": "Core Theory",
-                              "category": "Theory",
-                              "credits": 2,
-                              "hours": 22,
-                              "internalMarks": 40,
-                              "externalMarks": 60,
-                              "totalMarks": 100,
-                              "units": [
-                                    {
-                                          "unitNumber": "Part I",
-                                          "title": "Data & Feature Preprocessing",
-                                          "topics": [
-                                                "Features in Machine Learning, Numerical vs Categorical Data Types",
-                                                "Missing Data Handling, Cleaning, Feature Scaling, Normalization"
-                                          ]
-                                    },
-                                    {
-                                          "unitNumber": "Part II",
-                                          "title": "Numerical & Categorical Feature Techniques",
-                                          "topics": [
-                                                "Binning, Discretization, Polynomial Features, One-Hot Encoding, Label Encoding"
-                                          ]
-                                    },
-                                    {
-                                          "unitNumber": "Part III",
-                                          "title": "Feature Selection Methods",
-                                          "topics": [
-                                                "Feature Selection: Filter, Wrapper, and Hybrid Methods"
-                                          ]
-                                    },
-                                    {
-                                          "unitNumber": "Part IV",
-                                          "title": "Feature Reduction",
-                                          "topics": [
-                                                "Principal Component Analysis (PCA) Concepts & Applications"
-                                          ]
-                                    }
-                              ],
-                              "textbooks": [
-                                    "Data Science and Data Analytics Using Python, M.C. Trivedi.",
-                                    "Feature Engineering for Machine Learning, Alice Zheng & Amanda Casari."
-                              ]
-                        },
-                        {
                               "code": "VAC24201",
                               "name": "Environmental Studies & Sustainability",
-                              "type": "Value Added",
+                              "type": "Value Added Course",
                               "category": "Theory",
                               "credits": 3,
                               "hours": 33,
@@ -602,30 +529,31 @@ const SYLLABUS_DATA = {
                               "units": [
                                     {
                                           "unitNumber": "Part I",
-                                          "title": "Environmental Studies & Climate Change",
+                                          "title": "Multidisciplinary Nature & Climate Change",
                                           "topics": [
-                                                "Multidisciplinary Nature, Individual Role in Protection, Climate Change Causes & Mitigation"
+                                                "Scope, Importance, IT Role in Environment Protection",
+                                                "Climate Change: Causes, Adaptation, Mitigation, Dolphin Survival Case Study, IPCC Laws"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part II",
-                                          "title": "Ecosystem Dynamics",
+                                          "title": "Ecosystems",
                                           "topics": [
-                                                "Ecosystem Structure, Energy Flow, Food Chains, Food Web, Ecological Pyramids"
+                                                "Structure, Energy Flow, Food Chains, Food Webs, Ecological Pyramids"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part III",
-                                          "title": "Biodiversity & Pollution Control",
+                                          "title": "Biodiversity & Pollution",
                                           "topics": [
-                                                "Biodiversity Hotspots & Conservation, Pollution Types (Air, Water, Soil, Noise), Waste Management"
+                                                "Hotspots, Threats & Conservation of Biodiversity, Air/Water/Soil/Noise Pollution & Waste Management"
                                           ]
                                     },
                                     {
                                           "unitNumber": "Part IV",
                                           "title": "Social Issues & Disaster Management",
                                           "topics": [
-                                                "Global Warming, Acid Rain, Wildlife & Forest Acts, Population Growth & Disaster Management"
+                                                "Global Warming, Ozone Depletion, Acid Rain, Wildlife & Forest Acts, Disaster Management (Floods, Earthquakes)"
                                           ]
                                     }
                               ],
@@ -635,20 +563,66 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "EMC-25101",
-                              "name": "Entrepreneurship Setup and Launch",
-                              "type": "Skill Enhancement Lab",
+                              "code": "BCA24207",
+                              "name": "Designing Lab Photoshop",
+                              "type": "Skill Enhancement",
                               "category": "Lab",
-                              "credits": 2,
-                              "hours": 4,
+                              "credits": 1,
+                              "hours": 2,
                               "internalMarks": 60,
                               "externalMarks": 40,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "12-Week Action Lab: Defining Entrepreneurship & Identifying Local Entrepreneurs",
-                                    "Personal Value Map Creation (Need, Skill, Offer)",
-                                    "Selecting Business Path (Content, Dropshipping, Cloud Kitchen, Services)",
-                                    "Customer Validation, Product Launch & Achieving First \u20b9100 / \u20b910,000 Revenue Target"
+                                    "Simple text effects & Image restoration",
+                                    "Image manipulation in Photoshop & Movie poster concept",
+                                    "Creating story board & Digital scenery creation",
+                                    "UI Design for smart phones & Website layout creation",
+                                    "Set extension in Photoshop & Digital Matte painting"
+                              ]
+                        },
+                        {
+                              "code": "AEC24201",
+                              "name": "Foundation Course in English-II",
+                              "type": "AECC",
+                              "category": "Theory",
+                              "credits": 2,
+                              "hours": 22,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Part I",
+                                          "title": "Effective Listening Skills",
+                                          "topics": [
+                                                "Listening vs Hearing, Types & Barriers of Listening"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Part II",
+                                          "title": "Essentials of Grammar & Condensation",
+                                          "topics": [
+                                                "Parts of Speech, Subject-Verb Agreement, Precis Writing Principles & Practice"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Part III",
+                                          "title": "Vocabulary Building",
+                                          "topics": [
+                                                "Idioms, One-word Substitution, Homonyms, Homophones"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Part IV",
+                                          "title": "Business Letters & Literary Texts",
+                                          "topics": [
+                                                "Layout & Types of Business Letters, Tagore's 'Where the Mind is without Fear' & E.V. Lucas 'School for Sympathy'"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Technical Communication, Meenakshi Raman, Sangeeta Sharma.",
+                                    "Communication Skills, Sanjay Kumar, Pushp Lata, Oxford."
                               ]
                         }
                   ]
@@ -656,11 +630,11 @@ const SYLLABUS_DATA = {
             {
                   "sem": 3,
                   "title": "Semester 3",
-                  "totalCredits": 22,
-                  "totalMarks": 900,
+                  "totalCredits": 20,
+                  "totalMarks": 800,
                   "subjects": [
                         {
-                              "code": "BCA25301",
+                              "code": "BCA24301",
                               "name": "Computer Networks",
                               "type": "Core Theory",
                               "category": "Theory",
@@ -671,31 +645,32 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Network Types & Topologies",
+                                          "unitNumber": "Unit I",
+                                          "title": "Network Types & Switching",
                                           "topics": [
-                                                "LAN, MAN, WAN, Topologies (Bus, Star, Ring, Mesh, Hybrid), Transmission Media, Switching Techniques"
+                                                "LAN, MAN, WAN, Topologies (Bus, Star, Ring, Mesh, Tree, Hybrid), Wired Media, Circuit/Message/Packet Switching"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Data Communication & Network Layer",
+                                          "unitNumber": "Unit II",
+                                          "title": "Data Communication & Routing",
                                           "topics": [
-                                                "Modems, Transmission Modes, MAC Sublayer (CSMA/CD), IEEE 802 Standards, Routing Algorithms, Leaky/Token Bucket"
+                                                "Digital/Analog Transmission, Modems, MAC Sublayer (CSMA/CD/CA, IEEE 802.3/4/5)",
+                                                "Network Layer: Routing Algorithms, Congestion Control (Leaky/Token Bucket), Reference Models (OSI vs TCP/IP)"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "Reference Models & Data Link / Transport Layers",
+                                          "unitNumber": "Unit III",
+                                          "title": "Data Link & Transport Layers",
                                           "topics": [
-                                                "OSI vs TCP/IP Models, Data Link Framing, Error & Flow Control, Transport Protocols (TCP/UDP)"
+                                                "Framing, Error & Flow Control, SLIP/PPP, Transport Layer Protocol Elements (TCP/UDP)"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Application Layers & Protocols",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Upper Layers & Cryptography",
                                           "topics": [
-                                                "Session & Presentation Layers, Cryptography, Application Layer (WWW, DNS, FTP, HTTP)"
+                                                "Session RPC, Presentation Cryptography & Data Compression, Application Layer (WWW, DNS, Email, FTP, HTTP)"
                                           ]
                                     }
                               ],
@@ -705,7 +680,7 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25302",
+                              "code": "BCA24302",
                               "name": "Data Structures",
                               "type": "Core Theory",
                               "category": "Theory",
@@ -716,31 +691,31 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
+                                          "unitNumber": "Unit I",
                                           "title": "Arrays, Pointers & Recursion",
                                           "topics": [
-                                                "Algorithms, Complexity, Arrays (1D & Multi-D), Pointers, Memory Allocation, Strings"
+                                                "Algorithm Analysis, Complexity, Data Structures Classification, 1D & Multi-D Arrays, Pointers, Strings"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
+                                          "unitNumber": "Unit II",
                                           "title": "Stacks & Queues",
                                           "topics": [
-                                                "Stacks: Operations, Multiple Stacks; Queues: Circular Queue, Deque, Priority Queue"
+                                                "Stack Operations, Multiple Stack, Infix to Postfix, Circular Queue, Deque, Priority Queue"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Linked Lists & Trees",
                                           "topics": [
-                                                "Singly, Doubly, Circular Linked Lists; Binary Trees, BST, Threaded Trees, AVL Trees, B-Trees"
+                                                "Singly, Doubly, Circular Linked Lists, Binary Trees, BST, AVL Trees, B-Trees"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Graphs, Sorting & Hashing",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Graphs, Searching, Sorting & Hashing",
                                           "topics": [
-                                                "Graph Traversals (BFS, DFS), Shortest Path, Sorting (Quick, Merge, Selection, Bubble), Hashing & Collision Resolution"
+                                                "Graph Traversals (BFS, DFS), Shortest Path, Searching & Sorting (Quick, Merge, Bubble, Selection), Hashing & Collisions"
                                           ]
                                     }
                               ],
@@ -750,7 +725,7 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25303",
+                              "code": "BCA24303",
                               "name": "Web Designing",
                               "type": "Skill Enhancement",
                               "category": "Theory",
@@ -761,31 +736,31 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Internet Basics & HTML",
+                                          "unitNumber": "Unit I",
+                                          "title": "Internet Basics",
                                           "topics": [
-                                                "Internet Domains, Client IP, Web Browsers, HTML Basics & Tags"
+                                                "Client IP, Domains, Web Server/Browser, HTML Singular & Paired Tags"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "HTML Formatting, Lists, Frames & CSS",
+                                          "unitNumber": "Unit II",
+                                          "title": "HTML Formatting, Lists & Graphics",
                                           "topics": [
-                                                "Formatting Tags, Lists, Graphics, Frames, CSS Style Tags, Image Hyperlinks, Tables"
+                                                "Text Formatting, Headings, Color Coding, Unordered/Ordered Lists, Adding Images & Alignment"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "HTML Forms",
+                                          "unitNumber": "Unit III",
+                                          "title": "Frames, Links, Tables & Forms",
                                           "topics": [
-                                                "Form Elements: Text, Password, Checkbox, Radio, Select & Options"
+                                                "Framesets, DHTML & CSS, Hyperlinks, Tables (Colspan/Rowspan), Form Controls (Inputs, Radio, Checkbox, Select)"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
+                                          "unitNumber": "Unit IV",
                                           "title": "JavaScript Fundamentals",
                                           "topics": [
-                                                "JS Variables, Operators, Loops, Functions, Strings, Arrays, Dates, Math, JSON"
+                                                "Variables, Operators, Loops, Functions, Objects, Events, String/Array Methods, Math, JSON"
                                           ]
                                     }
                               ],
@@ -795,63 +770,63 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25304",
+                              "code": "BCA24304",
                               "name": "Computer Networks Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Networking Devices & Component Familiarization",
-                                    "Resource Sharing (File & Printer)",
-                                    "TCP/IP Configuration & Dynamic IP Setup",
-                                    "Straight & Cross Cable Preparation",
-                                    "Packet Tracer Simulation, FTP & Proxy Server Configuration, Ping & Ipconfig Troubleshooting"
+                                    "LAN Adapters, Hubs, Switches, Routers Hardware Overview",
+                                    "Resource Sharing (Files, Printers) Configuration",
+                                    "TCP/IP Configuration in Windows & Linux",
+                                    "Straight & Cross Cable Preparation with Crimping Tools",
+                                    "FTP Server/Client & Proxy Configuration, Ping & Ipconfig Debugging"
                               ]
                         },
                         {
-                              "code": "BCA25305",
+                              "code": "BCA24305",
                               "name": "Data Structures Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Array Operations: Insertion, Deletion, Merging, Matrix Addition/Multiplication",
+                                    "1D Array Operations (Insertion, Deletion, Traversal, Merging)",
+                                    "Matrix Addition, Subtraction & Multiplication",
                                     "String Operations & Recursion",
-                                    "Stack & Queue Operations (Infix to Postfix, Circular Queue)",
-                                    "Linked List Operations (Singly & Doubly)",
-                                    "Binary Search Tree, BFS/DFS Graph Traversal & Sorting Algorithms"
+                                    "Stack & Queue Implementation (Array & Pointers)",
+                                    "Singly/Doubly Linked Lists & BST, Graph BFS/DFS Traversals, Sorting Algorithms"
                               ]
                         },
                         {
-                              "code": "BCA25306",
+                              "code": "BCA24306",
                               "name": "Web Designing Laboratory",
                               "type": "Skill Enhancement Lab",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "HTML Basic Page Design, College Letterhead & Student Bio-Data",
-                                    "Audio/Video Embedding & Page Hyperlinking",
+                                    "Basic HTML Page & Index Page Design",
+                                    "College Letterhead & Bio-Data Creation",
+                                    "Audio & Video Embedding & Internal Hyperlinks",
                                     "Department Timetable & Multi-Pane Frame Layouts",
-                                    "JavaScript Login & Registration Form Validation",
-                                    "Institute/Department Website Development Project"
+                                    "JavaScript Login & Registration Form Validation Project"
                               ]
                         },
                         {
-                              "code": "BCA25307",
+                              "code": "BCA24307",
                               "name": "Introduction to Artificial Intelligence",
-                              "type": "Professional Elective-I",
+                              "type": "Value Added Course",
                               "category": "Theory",
                               "credits": 3,
                               "hours": 33,
@@ -860,31 +835,32 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "AI Intro & Intelligent Agents",
+                                          "unitNumber": "Unit I",
+                                          "title": "AI & Intelligent Agents",
                                           "topics": [
-                                                "Rational Agents, Environments, Knowledge-Based Agents, Problem Solving Agents"
+                                                "Definition of AI, Rational Agents, Agent Structure, Knowledge-Based Problem Solving Agents"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Search Techniques & Game Playing",
+                                          "unitNumber": "Unit II",
+                                          "title": "Advanced Search Techniques",
                                           "topics": [
-                                                "Uninformed Search (DFS, BFS), Informed Search (Best First, A*, AO*), Minimax Search & Alpha-Beta Pruning"
+                                                "Uninformed Search (DFS, BFS, Iterative Deepening), Informed Search (Best-First, A*, AO*)",
+                                                "Adversarial Search (Minimax, Alpha-Beta Pruning, CSP Backtracking)"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "Logical Reasoning & Inference",
+                                          "unitNumber": "Unit III",
+                                          "title": "Logical Reasoning & Uncertainty",
                                           "topics": [
-                                                "Propositional Logic, Predicate Calculus, Forward/Backward Chaining, Resolution"
+                                                "Propositional & First-Order Predicate Logic, Unification, Forward/Backward Chaining, Resolution"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Prompt Engineering & Generative AI",
+                                          "unitNumber": "Unit IV",
+                                          "title": "AI Domains & Applications",
                                           "topics": [
-                                                "Principles of Prompting, LLM Prompts, Prompt Components, ChatGPT & Google Gemini Applications"
+                                                "Machine Learning, Computer Vision, Robotics, NLP, Deep Neural Networks, Expert Systems Architecture"
                                           ]
                                     }
                               ],
@@ -894,7 +870,7 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25308",
+                              "code": "BCA24308",
                               "name": "Software Engineering",
                               "type": "Professional Elective-I",
                               "category": "Theory",
@@ -905,42 +881,42 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Software Process Models",
+                                          "unitNumber": "Unit I",
+                                          "title": "Nature of Software & Models",
                                           "topics": [
-                                                "Need for Software Engineering, Prescriptive & Unified Process Models"
+                                                "Prescriptive & Specialized Process Models, Unified Process"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Requirements & Cost Estimation",
+                                          "unitNumber": "Unit II",
+                                          "title": "System Analyst & SRS",
                                           "topics": [
-                                                "System Analyst Role, SRS Properties, Decision Trees/Tables, Software Cost Estimation"
+                                                "SRS Properties, Functional & Non-Functional Requirements, Decision Trees/Tables, Cost Estimation"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Software Design Activities",
                                           "topics": [
-                                                "Cohesion, Coupling, Structured Analysis, Function vs Object-Oriented Design"
+                                                "Cohesion & Coupling, Structured Analysis, Function vs Object-Oriented Design"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
+                                          "unitNumber": "Unit IV",
                                           "title": "Testing & Software Metrics",
                                           "topics": [
-                                                "Unit, Integration, System Testing, Maintenance, Software Metrics & Measurement"
+                                                "Unit, Integration, System Testing, Maintenance, Software Measurement & Metrics"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "An Integrated Approach to Software Engineering, Pankaj Jalote.",
-                                    "Software Engineering, Ian Sommerville."
+                                    "Software Engineering: A Practitioner's Approach, Pressman, 7th Ed.",
+                                    "An Integrated Approach to Software Engineering, Pankaj Jalote."
                               ]
                         },
                         {
-                              "code": "BCA25309",
-                              "name": "Data Security & Privacy",
+                              "code": "BCA24309",
+                              "name": "Data Security and Privacy",
                               "type": "Professional Elective-I",
                               "category": "Theory",
                               "credits": 3,
@@ -950,31 +926,31 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Cryptography Fundamentals & Ciphers",
+                                          "unitNumber": "Unit I",
+                                          "title": "Symmetric Ciphers",
                                           "topics": [
-                                                "Security Goals, Cryptographic Attacks, Substitution/Transposition Ciphers, Block Ciphers"
+                                                "Security Goals, Cryptographic Attacks, Substitution & Transposition Ciphers, Stream & Block Ciphers"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "DES, AES & Digital Signatures",
+                                          "unitNumber": "Unit II",
+                                          "title": "DES, AES & RSA",
                                           "topics": [
-                                                "DES Structure, AES Cipher, RSA Cryptosystem, Digital Signatures, Data Hiding in Text"
+                                                "DES & AES Architecture, Asymmetric RSA Cryptosystem, Digital Signatures & Data Hiding in Text"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Data Hiding in Images",
                                           "topics": [
-                                                "LSB Encoding, BPCS Steganography, Watermarking, JPEG Steganography"
+                                                "LSB Encoding, BPCS Steganography, Spread Spectrum & Quantization Watermarking, Tamper Detection"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
+                                          "unitNumber": "Unit IV",
                                           "title": "Privacy & Legal Issues",
                                           "topics": [
-                                                "Privacy Concepts, Web & Email Security, Legal & Ethical Issues in Computer Security"
+                                                "Privacy Concepts, Web & Email Security, Legal & Ethical Issues in Computer Security, Computer Crime"
                                           ]
                                     }
                               ],
@@ -988,11 +964,11 @@ const SYLLABUS_DATA = {
             {
                   "sem": 4,
                   "title": "Semester 4",
-                  "totalCredits": 22,
-                  "totalMarks": 900,
+                  "totalCredits": 20,
+                  "totalMarks": 800,
                   "subjects": [
                         {
-                              "code": "BCA25401",
+                              "code": "BCA24401",
                               "name": "Programming in Python",
                               "type": "Core Theory",
                               "category": "Theory",
@@ -1003,41 +979,41 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Python Overview & Fundamentals",
+                                          "unitNumber": "Unit I",
+                                          "title": "Python Overview & Input/Output",
                                           "topics": [
-                                                "Python Features, Applications, Data Types, Operators, Expressions & Input/Output"
+                                                "Features, History, Path Setup, Interactive Help, Data Types, Conversions, Operators & Expressions"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Control Structures & Native Data Types",
+                                          "unitNumber": "Unit II",
+                                          "title": "Control Structures & Data Types",
                                           "topics": [
-                                                "Loops, Decision Statements, Lists, Tuples, Sets, Dictionaries, String Operations"
+                                                "Loops, Decision Statements, Lists, Tuples, Sets, Dictionaries, String Methods"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Functions & Modules",
                                           "topics": [
-                                                "User Defined Functions, Recursion, Scope, Modules & Python Packages"
+                                                "User Defined Functions, Recursion, Modules Creation & Path Searching, Python Packages"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Exception Handling, Files & OOP",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Exceptions, File Management & OOPS",
                                           "topics": [
-                                                "Exception Handling, File Read/Write Operations, Classes, Objects & Attributes"
+                                                "Built-in & User Exceptions, File Read/Write Operations, Classes, Objects & Garbage Collection"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Programming in Python, Pooja Sharma, BPB Publications.",
+                                    "Programming in Python, Pooja Sharma, BPB.",
                                     "Core Python Programming, R. Nageswara Rao."
                               ]
                         },
                         {
-                              "code": "BCA25402",
+                              "code": "BCA24402",
                               "name": "Database Management Systems",
                               "type": "Core Theory",
                               "category": "Theory",
@@ -1048,41 +1024,41 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "DBMS Intro & ER Model",
+                                          "unitNumber": "Unit I",
+                                          "title": "DBMS Architecture & Models",
                                           "topics": [
-                                                "DBMS Architecture, Data Models, Entity Relationship Diagrams"
+                                                "3-Level Architecture, Hierarchical, Network & Relational Models, ER Diagrams"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
+                                          "unitNumber": "Unit II",
                                           "title": "Relational Algebra, SQL & PL/SQL",
                                           "topics": [
-                                                "Relational Algebra, SQL (DDL, DML, DCL), PL/SQL Cursors, Procedures & Triggers"
+                                                "SQL DDL/DML/DCL, PL/SQL Cursors, Procedures, Stored Functions & Triggers"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "Database Normalization",
+                                          "unitNumber": "Unit III",
+                                          "title": "Normalization",
                                           "topics": [
-                                                "1NF, 2NF, 3NF, BCNF, 4NF, 5NF, DKNF Normal Forms"
+                                                "1NF, 2NF, 3NF, BCNF, 4NF, 5NF, DKNF Dependencies"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Concurrency, Recovery & Distributed Databases",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Recovery & Distributed DB",
                                           "topics": [
-                                                "Concurrency Control, Recovery, Database Security, Distributed Databases"
+                                                "Database Concurrency Control, Security, Integrity, Distributed Database Architecture"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Database System Concepts, Silberschatz, Korth, Sudarshan.",
-                                    "An Introduction to Database System, Bipin C. Desai."
+                                    "An Introduction to Database System, Bipin C. Desai.",
+                                    "Database System Concepts, Silberschatz, Korth, Sudarshan."
                               ]
                         },
                         {
-                              "code": "BCA25403",
+                              "code": "BCA24403",
                               "name": "Operating Systems",
                               "type": "Core Theory",
                               "category": "Theory",
@@ -1093,31 +1069,32 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "OS Fundamentals & Process Management",
+                                          "unitNumber": "Unit I",
+                                          "title": "Fundamentals & Process Management",
                                           "topics": [
-                                                "OS Functions, Kernel/Shell, PCB, State Transitions, Process Synchronization"
+                                                "OS Functions, Kernel/Shell, PCB, Schedulers, Process Synchronization",
+                                                "CPU Scheduling: FCFS, SJF, Round-Robin, Multilevel Queue"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "CPU Scheduling",
+                                          "unitNumber": "Unit II",
+                                          "title": "Memory Management",
                                           "topics": [
-                                                "Preemptive vs Non-Preemptive, FCFS, SJF, Round-Robin, Multilevel Queue"
+                                                "Paging, Segmentation, Virtual Memory, Demand Paging, Page Replacement"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "Memory Management & Virtual Memory",
+                                          "unitNumber": "Unit III",
+                                          "title": "I/O & File Management",
                                           "topics": [
-                                                "Address Binding, Paging, Segmentation, Demand Paging & Page Replacement"
+                                                "Device Drivers, Disk Storage, Directory Structures, Remote File Systems"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "I/O, File Management & Advanced OS",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Advanced OS & Linux Case Study",
                                           "topics": [
-                                                "I/O Devices, File Systems, Distributed/Real-Time OS, Linux Case Study"
+                                                "Distributed, Multiprocessor, Real-Time OS, Linux Case Study"
                                           ]
                                     }
                               ],
@@ -1127,56 +1104,60 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25404",
+                              "code": "BCA24404",
                               "name": "Programming in Python Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Basic Programs: Arithmetic, 2D/3D Shape Calculations, Quadratic Equations",
-                                    "Control Flow: Multiplication Tables, Fibonacci Series, Prime Numbers in Range",
-                                    "Lists & Dictionaries: Matrix Operations, Vowels Counting, Palindrome Check",
-                                    "Functions, Modules & Files: Module Creation, Rectangle/Circle Class, File Read/Append"
+                                    "Arithmetic, 2D/3D Shape Calculations, Quadratic Roots",
+                                    "Loops, Multiplication Tables, Fibonacci Series, Factorials, Prime Numbers",
+                                    "Matrix Transpose & Operations, String Vowels & Palindromes",
+                                    "Dictionary Operations, User Defined Functions & Modules",
+                                    "Rectangle/Circle Classes & Text File Operations"
                               ]
                         },
                         {
-                              "code": "BCA25405",
+                              "code": "BCA24405",
                               "name": "Database Management Systems Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
                                     "DDL, DML, DCL Commands (CREATE, ALTER, DROP, INSERT, UPDATE, DELETE)",
-                                    "Nested Queries, Aggregate Functions & Library Schema SQL",
-                                    "PL/SQL Blocks: Loop Sum, Triggers for Uppercase Conversion, Doctor Salary Updates"
+                                    "Nested Queries, Aggregate Functions & Order By",
+                                    "Library Schema SQL Queries & Views Creation",
+                                    "Order Database SQL Queries & UNION Operations",
+                                    "PL/SQL Blocks: Loops, Triggers, Rowcount & Doctor Salary Updates"
                               ]
                         },
                         {
-                              "code": "BCA25406",
+                              "code": "BCA24406",
                               "name": "Operating Systems Laboratory",
                               "type": "Core Practical",
                               "category": "Lab",
                               "credits": 1,
                               "hours": 2,
-                              "internalMarks": 60,
-                              "externalMarks": 40,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
                               "totalMarks": 100,
                               "labExperiments": [
-                                    "Installation of Windows & Linux OS (Dual Boot Setup)",
-                                    "Scheduling Algorithms Simulation (FCFS, SJF, Round-Robin)",
-                                    "Vi Editor Commands & Shell Scripting (Variables, I/O, Control Statements)"
+                                    "Windows & Linux OS Installation & Dual Booting",
+                                    "CPU Scheduling Simulation (FCFS, SJF, Round-Robin)",
+                                    "Vi Editor Commands & Shell Commands",
+                                    "Shell Scripting: Variables, I/O, Arithmetic & Control Statements (if, while, for)"
                               ]
                         },
                         {
-                              "code": "BCA25407",
+                              "code": "BCA24407",
                               "name": "Design Thinking and Innovation",
                               "type": "Skill Enhancement",
                               "category": "Theory",
@@ -1187,31 +1168,31 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
+                                          "unitNumber": "Unit I",
                                           "title": "Basics of Design Thinking",
                                           "topics": [
-                                                "Innovation in Business, Creative Problem Solving, Customer Centricity, Empathize-Define-Ideate-Prototype-Implement"
+                                                "Innovation Concept, Creative Thinking, AirBnB/Apple Success Stories, 4 Stages of Design Thinking"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Empathy in Innovation",
+                                          "unitNumber": "Unit II",
+                                          "title": "Empathy & Defining Problems",
                                           "topics": [
-                                                "Developing Empathy, Observing Information, Group Activities, Identifying Wicked Problems"
+                                                "Role of Empathy, Observing Information, Wicked Problems Identification & Impact"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "Ideate, Prototype & Implement",
                                           "topics": [
-                                                "Brainstorming, Customer Experience Mapping, Rapid Prototyping"
+                                                "Brainstorming Templates, Customer Experience Mapping, Rapid Prototyping Methods"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Feedback & Re-Design",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Feedback, Re-Design & Re-Create",
                                           "topics": [
-                                                "Feedback Loop, Ergonomic Challenges, Final Concept Testing & Presentation"
+                                                "Feedback Loop, UX Ergonomic Challenges, Final Concept Testing & Presentation"
                                           ]
                                     }
                               ],
@@ -1221,7 +1202,7 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25408",
+                              "code": "BCA24408",
                               "name": "Cloud Computing",
                               "type": "Professional Elective-II",
                               "category": "Theory",
@@ -1232,31 +1213,31 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Overview & Migration",
+                                          "unitNumber": "Unit I",
+                                          "title": "Computing Paradigms & Virtualization",
                                           "topics": [
-                                                "Grid, Cluster, Utility & Cloud Computing, Migration 7-Step Model, Virtualization & Hypervisors (Xen, VMware)"
+                                                "Grid, Cluster & Cloud Computing, Delivery Models, 7-Step Migration Model, Hypervisors (Xen, VMware, Hyper-V)"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
+                                          "unitNumber": "Unit II",
                                           "title": "Capacity Planning",
                                           "topics": [
-                                                "Elasticity vs Scalability, Baseline Measurements, System Metrics, Load Testing"
+                                                "Elasticity vs Scalability, Baseline Measurements, Load Testing, Server Types, Network Capacity"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
+                                          "unitNumber": "Unit III",
                                           "title": "SLA Management",
                                           "topics": [
-                                                "Types of SLA, SLA Life Cycle, Automated Policy-based Management"
+                                                "SLO Management, SLA Life Cycle, Automated Policy-Based Management"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
+                                          "unitNumber": "Unit IV",
                                           "title": "Cloud Security & Industry Platforms",
                                           "topics": [
-                                                "Securing Data, Encryption, AWS (Compute, Storage), Google AppEngine, Microsoft Azure"
+                                                "Brokered Cloud Storage Access, Encryption, AWS, Google AppEngine & Microsoft Azure Concepts"
                                           ]
                                     }
                               ],
@@ -1266,7 +1247,7 @@ const SYLLABUS_DATA = {
                               ]
                         },
                         {
-                              "code": "BCA25409",
+                              "code": "BCA24409",
                               "name": "Introduction to Biometrics",
                               "type": "Professional Elective-II",
                               "category": "Theory",
@@ -1277,37 +1258,700 @@ const SYLLABUS_DATA = {
                               "totalMarks": 100,
                               "units": [
                                     {
-                                          "unitNumber": "Part I",
-                                          "title": "Biometric Concepts & Frameworks",
+                                          "unitNumber": "Unit I",
+                                          "title": "Biometric Concepts & Fingerprint/Face/Iris",
                                           "topics": [
-                                                "Biometric System Modes & Architecture, Fingerprint, Face & Iris Recognition"
+                                                "Biometric System Errors, Architectures, Fingerprint, Facial Scan & Iris Scan Technical Descriptions"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part II",
-                                          "title": "Retina & Keystroke Dynamics",
+                                          "unitNumber": "Unit II",
+                                          "title": "Multi-Biometrics",
                                           "topics": [
-                                                "Retina & Hand Recognition, Signature & Handwriting Technology, Keystroke Dynamics"
+                                                "Unimodal vs Multimodal Systems, Operational Modes, Levels of Fusion"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part III",
-                                          "title": "Multibiometrics & Voice",
+                                          "unitNumber": "Unit III",
+                                          "title": "Signature & Keystroke Dynamics",
                                           "topics": [
-                                                "Multi-biometric Fusion Systems, Voice & Speech Biometrics"
+                                                "Signature & Handwriting Classification, Keystroke Dynamics, Voice Acquisition & Feature Extraction"
                                           ]
                                     },
                                     {
-                                          "unitNumber": "Part IV",
-                                          "title": "Biometric Applications",
+                                          "unitNumber": "Unit IV",
+                                          "title": "Biometric System Design & Databases",
                                           "topics": [
-                                                "Biometric System Security, Anti-spoofing, Real-world Application Domains"
+                                                "Pattern Recognition, Privacy Protection, Standardization, Biometric Database Security"
                                           ]
                                     }
                               ],
                               "textbooks": [
-                                    "Handbook of Biometrics, Anil K. Jain.",
-                                    "Introduction to Biometrics, Anil K. Jain, Arun A. Ross."
+                                    "Biometrics: Concepts and Applications, GR Sinha, Sandeep B. Patil.",
+                                    "Guide to Biometrics, Ruud M. Bolle."
+                              ]
+                        }
+                  ]
+            },
+            {
+                  "sem": 5,
+                  "title": "Semester 5",
+                  "totalCredits": 20,
+                  "totalMarks": 900,
+                  "subjects": [
+                        {
+                              "code": "BCA24501",
+                              "name": "Information Security",
+                              "type": "Skill Enhancement",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Security Problems & Cryptography",
+                                          "topics": [
+                                                "Computer Criminals, Defense Methods, Substitution & Transposition Ciphers, DES, AES & RSA Algorithms, Digital Signatures"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Program Security & OS Protection",
+                                          "topics": [
+                                                "Non-malicious Errors, Viruses & Targeted Malicious Code, Memory & File Protection Mechanisms"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Trusted OS & Database/Network Security",
+                                          "topics": [
+                                                "Trusted OS Design, Multilevel Database Security, Firewalls, IDS, Secure E-Mail"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Administering Security & Legal Issues",
+                                          "topics": [
+                                                "Risk Analysis, Security Policies, Information Law, Employee/Employer Rights, Corporate Security Case Studies"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Security in Computing, Charles P. Pfleeger.",
+                                    "The Basics of Information Security, Jason Andress."
+                              ]
+                        },
+                        {
+                              "code": "BCA24502",
+                              "name": "Information Security Laboratory",
+                              "type": "Skill Enhancement Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "DoS, Sniffing & Spoofing Attacks Analysis",
+                                    "Viruses, Trojans & Web Password Capturing Techniques",
+                                    "Honey Pot Anti-Intrusion & IP Authentication",
+                                    "S-DES, RSA & RC4 Encryption Implementation",
+                                    "Network Security, Ethical Hacking & Security Policies Exercises"
+                              ]
+                        },
+                        {
+                              "code": "BCA24503",
+                              "name": "Programming in JAVA",
+                              "type": "Core Theory",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Java Fundamentals & Essentials",
+                                          "topics": [
+                                                "Java Features, API, Primitive Data Types, String Class, Operators, Control Statements (if, switch, loops)"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Classes, Objects & Inheritance",
+                                          "topics": [
+                                                "Constructors, Static Members, Garbage Collection, Method Overriding, Polymorphism, Abstract Classes"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Arrays, Interfaces, Packages & Exceptions",
+                                          "topics": [
+                                                "Single & Multi-D Arrays, Interfaces, Packages Creation, Try-Catch Exception Handling"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Multithreading, Applets & I/O Streams",
+                                          "topics": [
+                                                "Thread Life Cycle & Synchronization, Applet Life Cycle, Byte & Character I/O Streams"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Programming with Java A Primer, E. Balagurusamy.",
+                                    "Java: The Complete Reference, Herbert Schildt."
+                              ]
+                        },
+                        {
+                              "code": "BCA24504",
+                              "name": "Programming in JAVA Laboratory",
+                              "type": "Core Practical",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Arithmetic, Area Calculations, Unit Conversions in Java",
+                                    "Quadratic Equation, Weekday Generator & Average Calculations",
+                                    "Single/Multi-D Array Sorting & String Operations",
+                                    "Divide by Zero & Array Index Out of Bounds Exception Handling",
+                                    "Multithreading, Inheritance, Interfaces, Packages & File Read/Write"
+                              ]
+                        },
+                        {
+                              "code": "BCA24506",
+                              "name": "Web Programming-I",
+                              "type": "Elective-III (Full Stack)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "PHP Fundamentals & Control Statements",
+                                          "topics": [
+                                                "Server-Side Scripting, PHP Syntax, Variables, Scope, Control Statements, User Defined Functions"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Web Interaction & Sessions",
+                                          "topics": [
+                                                "Embedding PHP into HTML, Form Handling (GET/POST), Cookie & Session Management"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Data Handling in PHP",
+                                          "topics": [
+                                                "Indexed, Associative & Multi-D Arrays, Array Functions, String Manipulation, File Operations & Uploads"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Backend Dev & Database Integration",
+                                          "topics": [
+                                                "Server-Side Architecture, Express.js Routing, MySQL Connection, DML CRUD Operations, JSON & REST APIs"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "PHP & MySQL Web Development, Luke Welling, Laura Thomson.",
+                                    "Learning PHP, MySQL & JavaScript, Robin Nixon."
+                              ]
+                        },
+                        {
+                              "code": "BCA24507",
+                              "name": "Web Programming-I Laboratory",
+                              "type": "Elective-III Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Arithmetic & Geometry Formulas in PHP",
+                                    "Natural Numbers Sum, Fibonacci Series, Factorials, Student Marks & Grades",
+                                    "Matrix Operations, Vowels Counting & String Palindromes",
+                                    "Session-Based Login System & Profile Page Navigation",
+                                    "File Upload/Download Scripts & MySQL Registration Form Project"
+                              ]
+                        },
+                        {
+                              "code": "BCA24508",
+                              "name": "Introduction to Machine Learning",
+                              "type": "Elective-III (Data Science)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "ML Overview & Regression",
+                                          "topics": [
+                                                "Machine Learning Categories, Process Flow, Linear & Logistic Regression"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Supervised Learning",
+                                          "topics": [
+                                                "Decision Trees, Induction Algorithm, Confusion Matrix, Random Forest Classifier"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Na\u00efve Bayes & SVM",
+                                          "topics": [
+                                                "Na\u00efve Bayes Classifier, Support Vector Machines (SVM), Hyperparameter Optimization (Grid vs Random Search)"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Clustering & Reinforcement Learning",
+                                          "topics": [
+                                                "K-Means, C-Means, Hierarchical Clustering, Reinforcement Learning Elements, MDP, Q-Learning"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Pattern Recognition and Machine Learning, Christopher M. Bishop.",
+                                    "Introduction to Machine Learning, Ethem Alpaydin."
+                              ]
+                        },
+                        {
+                              "code": "BCA24509",
+                              "name": "Introduction to Machine Learning Laboratory",
+                              "type": "Elective-III Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "CSV Numeric Data Basic Operations",
+                                    "Decision Tree & Random Forest Implementation",
+                                    "Na\u00efve Bayes Classifier Accuracy & Precision Evaluation",
+                                    "Heart Patient Diagnosis Bayesian Network Model",
+                                    "k-NN Iris Dataset Classification, K-Means Clustering & SVM Implementation"
+                              ]
+                        },
+                        {
+                              "code": "BCA24512",
+                              "name": "Digital Marketing",
+                              "type": "Elective-IV (Full Stack)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Digital Marketing & SMM",
+                                          "topics": [
+                                                "Inbound vs Outbound Marketing, POEM Model, Email Marketing Newsletters, Facebook/LinkedIn/Twitter/Instagram Marketing"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Search Engine Optimization (SEO)",
+                                          "topics": [
+                                                "On-Page vs Off-Page SEO, Keyword Research, HTML Basics for SEO, Page Rank Technology"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Content Strategy & Web Presence",
+                                          "topics": [
+                                                "Content Marketing Blocks, Keyword Analysis Tools, Driving Online Web Traffic, Blogging Strategy"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Online Ads & Web Analytics",
+                                          "topics": [
+                                                "PPC Model (CPC, CPM, CTR), Mobile SMS Marketing, On-site & Off-site Web Analytics"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Fundamentals of Digital Marketing, Puneet Singh Bhatia.",
+                                    "Digital Marketing, Vandana Ahuja."
+                              ]
+                        },
+                        {
+                              "code": "BCA24513",
+                              "name": "Digital Marketing Laboratory",
+                              "type": "Elective-IV Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Display Advertising & Ecommerce Marketing Exploration",
+                                    "Facebook, LinkedIn, Twitter, Instagram Lead Generation Posts",
+                                    "Google AdWords & Google Analytics Traffic Tracking",
+                                    "Website SWOT Analysis & SEO Keyword Optimization",
+                                    "YouTube Channel Management & Blogging Strategy"
+                              ]
+                        },
+                        {
+                              "code": "BCA24505",
+                              "name": "Minor Project",
+                              "type": "Skill Enhancement",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Requirement Gathering & SRS Document",
+                                    "UML Diagrams & Database Schema Design",
+                                    "Full Stack Development / Machine Learning Module Implementation",
+                                    "Project Testing, Documentation & Final Viva"
+                              ]
+                        }
+                  ]
+            },
+            {
+                  "sem": 6,
+                  "title": "Semester 6",
+                  "totalCredits": 20,
+                  "totalMarks": 800,
+                  "subjects": [
+                        {
+                              "code": "BCA24601",
+                              "name": "Cyber Law & IPR",
+                              "type": "Skill Enhancement",
+                              "category": "Theory",
+                              "credits": 3,
+                              "hours": 33,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Cyber Law & Jurisdiction",
+                                          "topics": [
+                                                "Cyber Jurisprudence, Minimum Contacts Theory, Sliding Scale Theory, IT Act 2000 Jurisdiction"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Cyber Crimes & Privacy",
+                                          "topics": [
+                                                "Hacking, Forgery, Stalking, Pornography, Terror, Online Privacy & Data Protection"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Intellectual Property Rights",
+                                          "topics": [
+                                                "IPR in India & Abroad, Open Source Software, Patents Protection & Granting"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Copyrights & Trademarks",
+                                          "topics": [
+                                                "Copyright Scope & Duration, Related Rights vs Copyright, Trademarks Protection & Registration"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Cyber Law, Anirudh Rastogi.",
+                                    "Information Technology Law and Practice, Vakul Sharma."
+                              ]
+                        },
+                        {
+                              "code": "BCA24602",
+                              "name": "Cyber Law & IPR Laboratory",
+                              "type": "Skill Enhancement Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "IT Act 2000 Jurisdictional Case Studies",
+                                    "Digital Signatures Electronic Record Authentication",
+                                    "Patent System Impact & Granting Process Study",
+                                    "Copyright vs Related Rights Comparison",
+                                    "Trademark Sign Selection & Registration Process"
+                              ]
+                        },
+                        {
+                              "code": "BCA24603",
+                              "name": "Software Testing & Quality Assurance",
+                              "type": "Core Theory",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Software Testing Fundamentals",
+                                          "topics": [
+                                                "Bug Definition, Tester Role, Testing Axioms & Terms"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Black Box & White Box Testing",
+                                          "topics": [
+                                                "Static & Dynamic Black Box, Static & Dynamic White Box, Configuration & GUI Testing"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Web Site Testing",
+                                          "topics": [
+                                                "Web Page Testing Fundamentals, Gray Box Testing, Compatibility Testing"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Testing Tools & SQA Metrics",
+                                          "topics": [
+                                                "Automation Testing, Bug Life Cycle, SQA Metrics, CMM & ISO 9000 Standards"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Software Testing: Principles and Practices, Naresh Chauhan.",
+                                    "Software Testing, Ron Patton."
+                              ]
+                        },
+                        {
+                              "code": "BCA24605",
+                              "name": "Android Programming",
+                              "type": "Elective-V (Full Stack)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Android Overview & Environment",
+                                          "topics": [
+                                                "Characteristics of Mobile Apps, Android Architecture, UI Design, Application Data Management"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Cloud & Hardware Integration",
+                                          "topics": [
+                                                "Cloud Services Integration, Sensors, Networking in Mobile Apps"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "Enterprise & Mobile Software Engg",
+                                          "topics": [
+                                                "Scalability, Performance, Security, Mobile App Testing Methodologies"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Android Project Directory Structure",
+                                          "topics": [
+                                                "Resources Folders, Values Folder, Android XML Layouts"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Android Studio Application Development, Belen Cruz.",
+                                    "Android for Programmers, Deitel & Deitel."
+                              ]
+                        },
+                        {
+                              "code": "BCA24606",
+                              "name": "Android Programming Laboratory",
+                              "type": "Elective-V Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Java & Android SDK Setup",
+                                    "UI Controls: Text Boxes, Buttons, Radio Buttons, Checkboxes",
+                                    "Intents, Intent Filters, Activities, Services & Action Bar",
+                                    "Media Player, Content Providers & Camera Access",
+                                    "Location Services, Hardware Sensors & Animations Applications"
+                              ]
+                        },
+                        {
+                              "code": "BCA24613",
+                              "name": "Web Programming-II",
+                              "type": "Elective-VI (Full Stack)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "Full-Stack JS & Node.js Back-End",
+                                          "topics": [
+                                                "Node.js Setup, npm, REPL, Async/Await, Express.js Server, Routing, RESTful API Design, MongoDB Connection"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Front-End with React.js",
+                                          "topics": [
+                                                "JSX Syntax, Virtual DOM, Components, Props & State, React Router, Controlled Forms, useState & useEffect Hooks"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "React Node Integration & AJAX/XML",
+                                          "topics": [
+                                                "CORS, JWT Authentication, AJAX in Web, XML Basics, Bootstrap Components"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Flutter & Dart",
+                                          "topics": [
+                                                "Cross-Platform Dev Overview, Flutter SDK Setup, Dart Language Basics & OOP Concepts"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Web Development with Node and Express, Ethan Brown.",
+                                    "Flutter in Action, Eric Windmill."
+                              ]
+                        },
+                        {
+                              "code": "BCA24614",
+                              "name": "Web Programming-II Laboratory",
+                              "type": "Elective-VI Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Node.js REST API Building & MongoDB Postman Testing",
+                                    "React App Creation (Weather App / Movie Search)",
+                                    "React Router Multi-Page Navigation & Public API Consumption",
+                                    "Full-Stack Mini Project (Blog System / Notes App)",
+                                    "Flutter Environment Setup & Student Attendance App Prototype"
+                              ]
+                        },
+                        {
+                              "code": "BCA24615",
+                              "name": "Prompt Engineering",
+                              "type": "Elective-VI (AIML)",
+                              "category": "Theory",
+                              "credits": 4,
+                              "hours": 44,
+                              "internalMarks": 40,
+                              "externalMarks": 60,
+                              "totalMarks": 100,
+                              "units": [
+                                    {
+                                          "unitNumber": "Unit I",
+                                          "title": "LLMs & Prompting Principles",
+                                          "topics": [
+                                                "Large Language Models Evolution, 5 Principles of Prompting, Defining Personality in Prompts"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit II",
+                                          "title": "Text Generation Practices",
+                                          "topics": [
+                                                "List Generation, ELI5, Role Prompting, Text Style Unbundling"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit III",
+                                          "title": "AI Content & Diffusion Models",
+                                          "topics": [
+                                                "Copywriting, Social Media & Video Scripts, DALL-E, Midjourney, Stable Diffusion, Negative Prompts"
+                                          ]
+                                    },
+                                    {
+                                          "unitNumber": "Unit IV",
+                                          "title": "Building AI Applications",
+                                          "topics": [
+                                                "AI Blog Writing, Topic Research, Outline Generation, User Interface, Ethical Considerations"
+                                          ]
+                                    }
+                              ],
+                              "textbooks": [
+                                    "Artificial Intelligence Basics, Tom Taulli.",
+                                    "Deep Learning, Ian Goodfellow."
+                              ]
+                        },
+                        {
+                              "code": "BCA24616",
+                              "name": "Prompt Engineering Laboratory",
+                              "type": "Elective-VI Lab",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "ChatGPT & Google Gemini Text Generation Exploration",
+                                    "Role Prompting, Few-Shot Prompting & Structured Prompts",
+                                    "Blogs, Emails & Social Media Content Generation",
+                                    "DALL-E & Stable Diffusion Image Generation Prompts",
+                                    "AI Chatbot & Content Generator Mini Project"
+                              ]
+                        },
+                        {
+                              "code": "BCA24604",
+                              "name": "Major Project",
+                              "type": "Skill Enhancement",
+                              "category": "Lab",
+                              "credits": 1,
+                              "hours": 2,
+                              "internalMarks": 60,
+                              "externalMarks": 40,
+                              "totalMarks": 100,
+                              "labExperiments": [
+                                    "Problem Formulation & System Architecture",
+                                    "Database Design & API Development",
+                                    "Front-End Integration & User Experience Polish",
+                                    "Comprehensive System Testing & Performance Metrics",
+                                    "Project Report Submission & External Viva Defense"
                               ]
                         }
                   ]
